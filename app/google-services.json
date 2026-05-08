@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "260892053024",
+    "firebase_url": "https://agri-ai-crop-doctor-default-rtdb.firebaseio.com",
+    "project_id": "agri-ai-crop-doctor",
+    "storage_bucket": "agri-ai-crop-doctor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260892053024:android:85912dff77030d97cff645",
+        "android_client_info": {
+          "package_name": "com.example.agri_aicropdoctor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "260892053024-j50rhfg694qnsiksq1rdl1862q9jl3sj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.agri_aicropdoctor",
+            "certificate_hash": "3841725026833e21b0e1ea62bcf9c2ccdeac639b"
+          }
+        },
+        {
+          "client_id": "260892053024-g6trdru5lpaphc9iio29l47bce4s2o87.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqHk6tb7Nk1X-8eJ8fyzRWL7ZRuzTrqOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "260892053024-g6trdru5lpaphc9iio29l47bce4s2o87.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
